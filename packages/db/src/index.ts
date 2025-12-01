@@ -7,8 +7,8 @@ const adapter = new PrismaPg({
   connectionString,
 });
 
-const prisma = new PrismaClient({
+const prisma: PrismaClient = new PrismaClient({
   adapter,
-});
+}); 
 
 export { prisma };
